@@ -34,15 +34,36 @@
 
     /* ─── Header — Bild oben fixiert, nach rechts verschoben, softer Verlauf ── */
     header {
+      position: relative;
       padding: 6rem 0;
       background: linear-gradient(90deg, rgba(38, 34, 32, 0.7) 0%, rgba(38, 34, 32, 0.0) 50%), 
-        url('../img/kay-2.jpg');
+        url('../img/bg.jpg');
       background-size: cover;
-      background-position: 75% 0; /* Oberkante top 0, nach rechts verschoben */
+      background-position: 50% 50%;
       color: #fff;
+      position: relative;
+      overflow: hidden;
     }
-    .header-inner { max-width: 900px; margin: 0 auto; padding: 0 2rem; }
-    header img.logo { display: block; height: 52px; width: auto; margin-bottom: 1.9rem; }
+.header-image {
+    position: absolute;
+    left: calc( 50% - 120px);
+    bottom: 0;
+
+    height: 100%;
+    width: auto;
+    max-height: 100%;
+
+    z-index: 1;
+}
+    .header-inner { 
+      position: relative;
+      z-index: 2;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      max-width: 900px; margin: 0 auto; padding: 0 2rem; 
+    }
+    header img.logo { display: block; height: 60px; width: auto; margin-bottom: 1.9rem; }
     header .identity-text { font-size: 0.85em; line-height: 1.5; }
     header .identity-text.contact { margin-top: 1.6rem; }
     header .identity-text strong { display: inline-block; margin-top: 0.4em; }
@@ -178,6 +199,7 @@
 <body>
 
 <header>
+      <img class="header-image" src="img/kay.png" alt="Kay Wiegand">
   <div class="header-inner">
     <img class="logo" src="img/logo-k-white.png" alt="Kay Wiegand Logo">
     <p class="identity-text">
@@ -195,7 +217,6 @@
       <a href="mailto:hey@kaywiegand.de">hey@kaywiegand.de</a>
     </p>
   </div>
-
 </header>
 
 <nav class="fixed-nav">
