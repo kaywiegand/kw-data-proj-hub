@@ -32,10 +32,14 @@
       color: var(--ink); line-height: 1.6; background: var(--bg);
     }
 
-    /* ─── Header — NUR Logo + Kontakt, alles untereinander, dunkel ── */
+    /* ─── Header — Bild oben fixiert, nach rechts verschoben, softer Verlauf ── */
     header {
-      background: #3E4A5C; color: #fff;
       padding: 6rem 0;
+      background: linear-gradient(90deg, rgba(38, 34, 32, 0.7) 0%, rgba(38, 34, 32, 0.0) 50%), 
+        url('../img/kay-2.jpg');
+      background-size: cover;
+      background-position: 75% 0; /* Oberkante top 0, nach rechts verschoben */
+      color: #fff;
     }
     .header-inner { max-width: 900px; margin: 0 auto; padding: 0 2rem; }
     header img.logo { display: block; height: 52px; width: auto; margin-bottom: 1.9rem; }
@@ -95,6 +99,11 @@
       text-decoration: none; color: inherit;
       transition: background 0.15s, transform 0.15s;
       display: flex; flex-direction: column;
+    }
+    .view-card--inactive {
+      filter: brightness(0.6);
+      opacity: 0.4;
+      pointer-events: none;
     }
     .view-card:hover { background: var(--accent-light); transform: translateY(-2px); }
     .view-label { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 1em; color: var(--accent); }
@@ -159,6 +168,9 @@
     footer a { color: var(--accent); text-decoration: none; }
     footer a:hover { text-decoration: underline; }
   </style>
+
+
+
 </head>
 <body>
 
@@ -180,6 +192,7 @@
       <a href="mailto:hey@kaywiegand.de">hey@kaywiegand.de</a>
     </p>
   </div>
+
 </header>
 
 <nav class="fixed-nav">
@@ -200,23 +213,23 @@
   <div class="kpi-row">
     <div class="kpi accent">
       <div class="v">94 M+</div>
-      <div class="l">Max. Datensätze in einem Projekt</div>
+      <div class="l">Max. Datensätze in Pipeline</div>
     </div>
     <div class="kpi">
-      <div class="v">448</div>
-      <div class="l">Max. ML-Model-Runs in einem Projekt</div>
+      <div class="v">844+</div>
+      <div class="l">ML-Model-Runs & Tests</div>
     </div>
     <div class="kpi">
-      <div class="v">1</div>
-      <div class="l">Data-Engineering-Projekt</div>
+      <div class="v">8+</div>
+      <div class="l">Kernmetriken evaluiert</div>
     </div>
     <div class="kpi">
-      <div class="v">2</div>
-      <div class="l">Data-Science-Projekte</div>
+      <div class="v">12+</div>
+      <div class="l">Algorithmen angewandt</div>
     </div>
     <div class="kpi">
-      <div class="v">1</div>
-      <div class="l">Data-Analysis-Projekte</div>
+      <div class="v">15+</div>
+      <div class="l">Quellen & APIs integriert</div>
     </div>
   </div>
 </div>
@@ -250,7 +263,7 @@
       <a href="https://kaywiegand.github.io/zh-tram-flow/" class="view-card" target="_blank">
         <div class="view-label">Zurich Tram Flow</div>
         <h3>Verspätungsvorhersage</h3>
-        <p class="view-desc">Verspätungsvorhersage im Zürcher Tramnetz — vom Rohdatensatz zum ML-Modell mit Dashboard.</p>
+        <p class="view-desc">Verspätungsvorhersage im Zürcher Tramnetz — vom Rohdatensatz zum ML-Modell mit Dashboard. → OTP · MAE · LightGBM</p>
         <div class="view-badge">Data Science</div>
       </a>
       <a href="https://kaywiegand.github.io/zh-tram-data/" class="view-card" target="_blank">
@@ -262,7 +275,7 @@
       <a href="https://kaywiegand.github.io/us-used-vehicle-resales/" class="view-card" target="_blank">
         <div class="view-label">US Used Vehicle Resales</div>
         <h3>Bad-Buy Prediction</h3>
-        <p class="view-desc">Bad-Buy Prediction — Fehlkäufe vor dem Kauf erkennen, 448-Runs-Experimentierframework.</p>
+        <p class="view-desc">Bad-Buy Prediction — Fehlkäufe vor dem Kauf erkennen, 448-Runs-Experimentierframework. → Classification · F1 · RF </p>
         <div class="view-badge">Data Science</div>
       </a>
       <a href="https://github.com/kaywiegand/wgnd-ai-dev-toolchain" class="view-card" target="_blank">
@@ -274,13 +287,47 @@
       <a href="https://kaywiegand.github.io/fl-airport-company/" class="view-card" target="_blank">
         <div class="view-label">fLAirport</div>
         <h3>Pünktlichkeitsanalyse</h3>
-        <p class="view-desc">Business-Intelligence-Analyse unpünktlicher Flüge am Los Angeles International Airport, 2015–2017 — Power BI Reporting &amp; Dashboarding.</p>
+        <p class="view-desc">Business-Intelligence-Analyse unpünktlicher Flüge am Los Angeles International Airport, 2015–2017 — Power BI Reporting &amp; Dashboarding. → OTP</p>
         <div class="view-badge">Business Intelligence</div>
       </a>
+      <!-- ─── Coming Soon ─── -->
+
+      <a href="https://kaywiegand.github.io/" class="view-card view-card--inactive" target="_blank">
+        <div class="view-label">Coming Soon</div>
+        <h3>ML Delay Prediction</h3>
+        <p class="view-desc">Verspätungsvorhersage für Taxifahrten in Quito — MAE 140.5s, Feature Engineering vs. Rohphysik im 396-Run-Experiment. → Regression · SVR · MAE</p>
+        <div class="view-badge">Data Science</div>
+      </a>
+      <a href="https://kaywiegand.github.io/" class="view-card view-card--inactive" target="_blank">
+        <div class="view-label">Coming Soon</div>
+        <h3>Route Classification</h3>
+        <p class="view-desc">JFK-Punkteanalyse & Flotten-Optimierung — 300k Fahrten, 2016 Yellow Taxi, Routensegmentierung & Nachfragemuster. → Classification · Revenue/Trip</p>
+        <div class="view-badge">Data Analysis</div>
+      </a>
+      <a href="https://kaywiegand.github.io/" class="view-card view-card--inactive" target="_blank">
+        <div class="view-label">Coming Soon</div>
+        <h3>Churn-Rate mit LogReg</h3>
+        <p class="view-desc">Abwanderungsanalyse im Florida-Markt: 3,3k Kunden, Kampagnen-Zielgruppen für Stadtteile & Risikokunden per Logistischer Regression. → Classification · Logistic Regression · Pseudo-R2</p>
+        <div class="view-badge">Data Analysis</div>
+      </a>
+
+      <a href="https://kaywiegand.github.io/" class="view-card view-card--inactive" target="_blank">
+        <div class="view-label">Coming Soon</div>
+        <h3>Support Ticket NLP & Sentiment</h3>
+        <p class="view-desc">Unstrukturierte Textanalyse von Support-Anfragen — Tokenisierung, Embeddings & automatisierte Themen-Klassifizierung. → NLP · Classification · F1-Score</p>
+        <div class="view-badge">Data Science</div>
+      </a>
+      <a href="https://kaywiegand.github.io/" class="view-card view-card--inactive" target="_blank">
+        <div class="view-label">Coming Soon</div>
+        <h3>Energy Demand Forecasting</h3>
+        <p class="view-desc">Echte Zeitreihen-Prognose für stündlichen Strombedarf — Lag-Features, Rolling Windows & Trendanalyse. → Time Series · Regression · RMSE</p>
+        <div class="view-badge">Data Science</div>
+      </a>
+
     </div>
   </section>
 
-  <!-- ─── Data-to-Value Approach — E9 Variante B: Verbundene Linie ─── -->
+  <!-- ─── Data-to-Value Approach ─── -->
   <section id="vorgehen">
     <div class="section-label">Vorgehen</div>
     <h2>Data-to-Value Approach</h2>
@@ -295,7 +342,7 @@
     <div class="vb-grid">
       <div class="vb-col">
         <div class="vb-inner">
-          <h4>Insight &amp; Discovery</h4>
+          <h4>Business Understanding</h4>
           <ul>
             <li>Business Problems &amp; Processes</li>
             <li>Systems &amp; Data Landscape</li>
@@ -305,7 +352,7 @@
       </div>
       <div class="vb-col">
         <div class="vb-inner wide">
-          <h4>Decision &amp; Action</h4>
+          <h4>Data & Technology</h4>
           <ul>
             <li>Data Architecture &amp; Integration</li>
             <li>Analytics &amp; Data Science</li>
@@ -315,11 +362,11 @@
       </div>
       <div class="vb-col">
         <div class="vb-inner">
-          <h4>Value &amp; Growth</h4>
+          <h4>Business Impact</h4>
           <ul>
-            <li>Insights extrahieren</li>
-            <li>Decisions fundieren</li>
-            <li>Value generieren</li>
+            <li>Insight &amp; Discovery</li>
+            <li>Decision &amp; Action</li>
+            <li>Value &amp; Growth</li>
           </ul>
         </div>
       </div>
@@ -331,7 +378,7 @@
     </div>
   </section>
 
-  <!-- ─── Data Analytics Workflow (~CRISP-DM) ─────────────── -->
+  <!-- ─── Data Analytics Workflow ─────────────── -->
   <section id="umsetzung">
     <div class="section-label">Umsetzung</div>
     <h2>Data Analytics Workflow (~CRISP-DM)</h2>
@@ -358,7 +405,7 @@
     </div>
   </section>
 
-  <!-- ─── Tooling — E6 Box-Grid ─────────────── -->
+  <!-- ─── Tooling ─────────────── -->
   <section id="tooling">
     <div class="section-label">Tooling</div>
     <h2>Eingesetzte Tech-Stacks</h2>
