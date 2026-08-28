@@ -156,3 +156,21 @@ Metriken, Findings, Outputs gehören in Notebooks/Code — nicht hier.
   (inkl. Privacy-Klärung Depot, Framing Gym).
 - Nächster Schritt: keiner offen — Karten füllen sich, sobald die
   Projekte portfolio-ready sind.
+
+## 2026-08-28 — ML-Tech-Stack ehrlicher, nyc-taxi-routes aktiv
+
+- **Tooling-Box "Machine Learning"** von "scikit-learn · LightGBM" auf
+  "scikit-learn · LightGBM · XGBoost · Random Forest · Logistic Regression"
+  erweitert. Grund (Kay-Feedback): "LightGBM allein ist arm". Belegt über
+  die Live-Cases — zh-tram-flow: LightGBM (Produktiv) vs. XGBoost (Benchmark),
+  Baseline Stop-Mean; us-used-vehicle-resales: LogReg Ridge/Lasso (Champion),
+  Random Forest, HistGradientBoosting (3 Lernprinzipien × 2 Stufen, 448 Runs).
+  Nichts erfunden, per WebFetch der techview-Seiten verifiziert. Commit `4703685`.
+- **nyc-taxi-routes** ist live → Platzhalter "Route Classification" entfernt,
+  aktive Karte "NYC Taxi Routes" bei den Live-Cases (nach Telefonica Churn),
+  verlinkt auf `https://kaywiegand.github.io/nyc-taxi-routes/`. Copy an die
+  Live-Seite angepasst (293k Fahrten 2016, Bounding-Box-Zonen/Routen-
+  Klassifikation, Nachfrage nach Tag/Uhrzeit, JFK ~1,9 % Fahrten / ~10 %
+  Umsatz). Commit `d0836c7` direkt auf `main` → Pages-Deploy.
+- BACKLOG #2: nyc-taxi-routes geschlossen, offen nur noch research-engine.
+- Nächster Schritt: keiner offen.

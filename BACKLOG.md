@@ -10,7 +10,7 @@ Prio: `1` = hoch · `2` = mittel · `3` = niedrig
 | # | Beschreibung | Prio | Entdeckt in |
 | :--- | :--- | :--- | :--- |
 | 1 | Sobald `kw-data-portfolio` fertig ist: Hub archivieren oder auf sie umleiten | 3 | Setup |
-| 2 | Neue portfolio-ready Cases (research-engine, nyc-taxi-routes) ergänzen sobald Status wechselt — telefonica-churn erledigt (2026-08-28) | 2 | Setup |
+| 2 | Neue portfolio-ready Cases (research-engine) ergänzen sobald Status wechselt — telefonica-churn + nyc-taxi-routes erledigt (2026-08-28) | 2 | Setup |
 | 3 | KPI-Leiste erweitern sobald mehr Cases da sind — Komplexitäts-/Tiefe-Metriken statt reiner Volumen-Zahlen (voller Vorschlag siehe Notiz unten) | 2 | Kay-Feedback 2026-07-23 |
 | 5 | `kw-gym-tracker` + `kw-depot-report`: von Coming-Soon-Teaser auf echten verlinkten Case hochziehen sobald fertig. Gym: als Data-Analysis-Case framen (nicht als App), Plotly-Dash statt Streamlit. Depot: agentische Pipeline schärfen (MCP/Scalable), Privacy klären (Fake-Portfolio o. relativieren) | 2 | 2026-08-28 |
 | ~~4~~ | ~~5. Projektkarte mit echtem Case befüllen~~ — erledigt: fl-airport-company (fLAirport, Business Intelligence) ersetzt die Dopplung | ~~1~~ | Redesign 2026-07-23, erledigt 2026-07-23 |
