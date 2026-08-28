@@ -174,3 +174,31 @@ Metriken, Findings, Outputs gehören in Notebooks/Code — nicht hier.
   Umsatz). Commit `d0836c7` direkt auf `main` → Pages-Deploy.
 - BACKLOG #2: nyc-taxi-routes geschlossen, offen nur noch research-engine.
 - Nächster Schritt: keiner offen.
+
+## 2026-08-28 — Informations-Architektur der Projektkarten vereinheitlicht
+
+- **Ausgelöst durch Kay:** Titel sollen „knallen", weil viele Besucher nur
+  die Überschrift lesen; Disziplin steht ohnehin im Badge, Projektname in
+  der Caption. Ziel: sofortige Zuordnung + sichtbar machen, in welchen
+  Bereichen gearbeitet wurde.
+- **Zwei Probleme in der alten Struktur identifiziert** (Analyse in dieser
+  Session, Opus): (1) Drei Cases sind Verspätungs-/Pünktlichkeitsthemen —
+  als reine Ein-Wort-Titel („Verspätung/Pünktlichkeit/Fahrzeit") hätten sie
+  untereinander wie ein einziges Thema in drei Varianten gewirkt, also
+  schmal statt breit. (2) Die eigentliche Stärke — Branchenbreite über neun
+  Sektoren — war nirgends sichtbar, weil sie sich in Repo-Namen wie
+  „fLAirport" versteckte.
+- **Neue Slot-Regel** (Kay-Entscheidung, Variante „nur Branche · Ort"):
+  Caption = Branche + Ort · Titel = ein knappes deutsches Substantiv ·
+  Badge = Disziplin · Desc = Detail + Methoden-Tags. Der Projektname
+  entfällt auf dem Hub bewusst — er sagt Recruitern nichts und steht auf
+  der jeweiligen Case-Seite.
+- Branchen-Wording: „Nahverkehr · Zürich" statt „Öffentlicher Verkehr"
+  (Kay-Vorschlag, kürzer und in DE wie CH gängiger Branchenbegriff).
+- Inaktive Karten: Caption „Coming Soon · <Branche>", damit der
+  Status-Hinweis nicht verloren geht — die Dimmung allein trägt ihn nicht.
+- Alle 12 Karten umgestellt, Commit `c752d34` auf `main`.
+- Offen aus dieser Session: Section-Intro der Projektübersicht soll noch um
+  den Hinweis auf die direkten GitHub-Repo-Links ergänzt werden (Variante A
+  = nur Intro-Text, Variante B = eigener Code-Link je Karte, erfordert
+  Umbau der Karte von einem `<a>` auf Container + zwei Links).
