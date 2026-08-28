@@ -133,3 +133,26 @@ Metriken, Findings, Outputs gehören in Notebooks/Code — nicht hier.
   research-engine und nyc-taxi-routes.
 - Nächster Schritt: keiner offen — weiter bei BACKLOG #2/#3, sobald die
   nächsten Cases portfolio-ready sind.
+
+## 2026-08-28 — Zwei Coming-Soon-Teaser ergänzt (gym-tracker, depot-report)
+
+- Nach Portfolio-Bewertung zweier Pipeline-Projekte (Chat) zwei neue
+  inaktive Karten am Anfang des Coming-Soon-Blocks in `public/index.html`:
+  - **Personal Health Analytics** (`kw-gym-tracker`) — Badge "Data Analysis".
+    Bewusst als Data-Analysis-Case positioniert, nicht als Fitness-App:
+    Kern ist selbst erhobene, longitudinale Trainings-/Körperdaten (BIA +
+    Health-App-Import) → Analyse → Dashboard. Kay-Entscheidung: **Plotly
+    Dash** statt Streamlit, weil zh-tram-flow schon Streamlit zeigt.
+  - **Agentic Depot Reporting** (`kw-depot-report`, noch in Planung) —
+    Badge "Tooling / Process / AI". Story = agentischer Daten-Workflow:
+    Positionsdaten per MCP von Scalable Capital, Pipeline entscheidet
+    selbst über Auswertungen, Report als Loop statt Skript.
+- Badge "Tooling / Process" → "Tooling / Process / AI" erweitert, auf der
+  bestehenden AI-DEV-Toolchain-Karte **und** der neuen Depot-Karte
+  (Kay-Entscheidung: beide Tooling-Karten, nicht die Health-Karte).
+- Copy vorab im Chat abgestimmt, nicht selbst erfunden. Commits `ce1353b`
+  (+ Vorlauf `9d48839`/`d5e65a2`) direkt auf `main` → Pages-Deploy.
+- BACKLOG #5 neu: beide Teaser auf echten Case hochziehen sobald fertig
+  (inkl. Privacy-Klärung Depot, Framing Gym).
+- Nächster Schritt: keiner offen — Karten füllen sich, sobald die
+  Projekte portfolio-ready sind.
