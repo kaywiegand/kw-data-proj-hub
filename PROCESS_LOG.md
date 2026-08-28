@@ -116,3 +116,20 @@ Metriken, Findings, Outputs gehören in Notebooks/Code — nicht hier.
   einsatzbereit für Bewerbungen. Weiterarbeit erst wieder, wenn neue
   Projekte/Cases anstehen (siehe BACKLOG #2 — weitere Cases ergänzen sobald
   Portfolio-Status wechselt; BACKLOG #3 — KPI-Vertiefung).
+
+## 2026-08-28 — telefonica-churn Case aktiv geschaltet
+
+- Platzhalter-Karte "Churn-Rate mit LogReg" (`view-card--inactive`) in
+  `public/index.html` entfernt, dafür aktive Karte "Telefonica Churn" bei
+  den Live-Cases (nach fLAirport) ergänzt, verlinkt auf
+  `https://kaywiegand.github.io/telefonica-churn/`.
+- Karten-Copy an die Live-Seite angepasst (Kay-Entscheidung, nicht den
+  Platzhaltertext übernommen): Beschreibung als EDA + Regression zur
+  Schwellenwert-Herleitung statt "Logistische Regression / Pseudo-R²" —
+  das Projekt nutzt kein Predictive Model. Badge bleibt "Data Analysis".
+- Commit direkt auf `main` gepusht (`9d48839`) → Pages-Deploy getriggert
+  (Workflow `pages.yml`, Trigger `push` auf `main` + `public/**`).
+- BACKLOG #2 aktualisiert: telefonica-churn erledigt, offen bleiben
+  research-engine und nyc-taxi-routes.
+- Nächster Schritt: keiner offen — weiter bei BACKLOG #2/#3, sobald die
+  nächsten Cases portfolio-ready sind.
