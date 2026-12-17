@@ -58,6 +58,6 @@ Kein `notebooks/`, `data/`, `src/` — reine Content-Seite.
 
 ## Pflege
 
-Neuer portfolio-ready Case in `docs/PROJECTS.md` → Karte in `public/index.html`
+Neuer portfolio-ready Case in `~/Claude-Workflow/PROJECTS.md` → Karte in `public/index.html`
 ergänzen. Case verliert Portfolio-Status → Karte entfernen. Rein manuell
 kuratiert, keine `portfolio.md`-Automatisierung wie bei Einzelprojekten.
